@@ -53,7 +53,7 @@ final class NotifyAction implements ActionInterface, ApiAwareInterface
         $this->mercanetBnpParibasBridge = $mercanetBnpParibasBridge;
     }
 
-    public function supports($request)
+    public function supports($request): bool
     {
         return
             $request instanceof Notify &&

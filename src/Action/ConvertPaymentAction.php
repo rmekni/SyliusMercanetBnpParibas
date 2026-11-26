@@ -27,7 +27,7 @@ final class ConvertPaymentAction implements ActionInterface, GatewayAwareInterfa
         $request->setResult([]);
     }
 
-    public function supports($request)
+    public function supports($request): bool
     {
         return
             $request instanceof Convert &&
